@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — SealWork</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+      color: #1e293b;
+      background: #f8fafc;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 32px;
+    }
+    h1 { color: #0f172a; margin-top: 0; font-size: 1.75rem; }
+    h2 { color: #0f172a; margin-top: 1.75rem; font-size: 1.15rem; }
+    p, li { color: #334155; }
+    .meta { color: #64748b; font-size: 0.9rem; margin-bottom: 1.5rem; }
+    .badge {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Offline-First &middot; Zero Data Collected</span>
+    <h1>Privacy Policy for SealWork</h1>
+    <p class="meta">
+      <strong>App:</strong> SealWork: Proof &amp; Handover<br>
+      <strong>Developer:</strong> BM<br>
+      <strong>Effective Date:</strong> December 26, 2026
+    </p>
+
+    <p>
+      SealWork is designed to operate completely offline on your Android device without
+      user accounts, developer servers, advertising SDKs, or analytics tracking.
+    </p>
+
+    <h2>1. Information We Collect</h2>
+    <p>
+      <strong>We do not collect, transmit, store on external servers, or sell any personal
+      or sensitive user data.</strong> SealWork v1.0 does not request internet access,
+      camera permission, location permission, or contacts access.
+    </p>
+
+    <h2>2. Local On-Device Storage &amp; Cryptographic Keys</h2>
+    <ul>
+      <li><strong>Proof records and stage notes</strong> you create are stored solely in the
+      app's private local storage on your device.</li>
+      <li><strong>Cryptographic signing keys</strong> are generated and stored inside your
+      device's Android Keystore (StrongBox hardware when supported, otherwise TEE/KeyMint).
+      Private keys never leave your device.</li>
+      <li><strong>Selected media files</strong> (via the Android system Photo Picker) are
+      read strictly on-device to calculate SHA-256 hashes. Media files are never uploaded
+      by SealWork.</li>
+    </ul>
+
+    <h2>3. User-Initiated Sharing &amp; Exports</h2>
+    <p>
+      When you explicitly choose to export or share a <code>PDF Certificate</code>,
+      <code>chain.json</code> file, <code>.proof</code> bundle, or offline handshake code,
+      the file is handed off to the destination app you select (such as an email client,
+      file manager, or messaging app). Any data processed by those third-party apps or
+      services is governed by their respective privacy policies.
+    </p>
+
+    <h2>4. Third-Party Services</h2>
+    <p>
+      SealWork contains no advertising networks, crash-reporting trackers, or third-party
+      analytics SDKs. Downloads and updates through Google Play are governed by Google's
+      Privacy Policy.
+    </p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>
+      Because we do not hold copies of your data, you control deletion completely. You can
+      remove individual records inside the app, clear SealWork's app storage in Android
+      Settings, or uninstall the app to permanently delete all locally stored proofs and
+      app-associated keys. Previously exported files saved outside the app remain where
+      you saved or shared them.
+    </p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>
+      SealWork is intended for general adult and professional use (18+) and does not
+      knowingly collect personal information from children.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      If future versions of SealWork introduce optional online features (such as optional
+      external timestamping), this policy and the Google Play Data safety section will be
+      updated before those features are released.
+    </p>
+
+    <h2>8. Contact</h2>
+    <p>
+      For privacy questions, please contact:
+      <a href="mailto:badarmunir.dev@gmail.com">badarmunir.dev@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
